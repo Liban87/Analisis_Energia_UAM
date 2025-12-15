@@ -1,0 +1,18 @@
+# Minimal dependencies to run Analisis_Consumos_UAM.ipynb
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+# Time series decomposition (optional but used if available)
+statsmodels>=0.14
+scipy>=1.11
+# Excel readers (xlsm/xlsx)
+openpyxl>=3.1
+# Parquet support (optional but recommended)
+pyarrow>=15
+# Interactive plotting (used in Ocupación notebook)
+plotly>=5.24
+# Timezone database (ensure America/Bogota is available)
+tzdata>=2024.1
+# Jupyter kernel support (run notebooks smoothly in VS Code)
+ipykernel>=6.29
